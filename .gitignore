@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+local-db-snapshot.json
+.DS_Store
